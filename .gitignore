@@ -1,0 +1,14 @@
+# Terraform local cache and provider binaries
+.terraform/
+
+# State can contain resource IDs and secrets
+*.tfstate
+*.tfstate.*
+
+# Local plan and crash artifacts
+*.tfplan
+crash.log
+crash.*.log
+
+# Local module clones (published separately, not this repo's source)
+mini-labs/*/modules/
