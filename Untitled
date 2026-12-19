@@ -1,0 +1,5 @@
+subnet_ids = [
+  "subnet-022d28c2156dd6e9a",
+  "subnet-0013773fb34268db9",
+]
+vpc_id = "vpc-05c74814ce66ad576"

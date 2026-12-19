@@ -34,6 +34,6 @@ resource "aws_instance" "dev" {
   ami             = data.aws_ami.ubuntu.id
   instance_type   = var.instance_type
   subnet_id       = data.aws_subnet.subnet.id
-  security_groups = [aws_security_group.dev_sg.id]
+  vpc_security_group_ids = [aws_security_group.dev_sg.id]
   tags            = var.tags
 }
